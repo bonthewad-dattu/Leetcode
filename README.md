@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/bonthewad-dattu/Leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/bonthewad-dattu/Leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/bonthewad-dattu/Leetcode/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/bonthewad-dattu/Leetcode/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bonthewad-dattu/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0171-excel-sheet-column-number](https://github.com/bonthewad-dattu/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/bonthewad-dattu/Leetcode/tree/master/0189-rotate-array) |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/bonthewad-dattu/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/bonthewad-dattu/Leetcode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/bonthewad-dattu/Leetcode/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bonthewad-dattu/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/bonthewad-dattu/Leetcode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/bonthewad-dattu/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -427,4 +429,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/bonthewad-dattu/Leetcode/tree/master/0232-implement-queue-using-stacks) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/bonthewad-dattu/Leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
