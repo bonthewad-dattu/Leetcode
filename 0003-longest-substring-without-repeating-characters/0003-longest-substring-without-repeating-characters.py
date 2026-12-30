@@ -7,8 +7,10 @@ class Solution:
                 if s[j] in unique:
                     break
                 unique.add(s[j])
-            max_length = max(max_length, len(unique))
-        return max_length
+            max_length = max(max_length,len(unique))
+        return max_length    
+
+
 
 
 
