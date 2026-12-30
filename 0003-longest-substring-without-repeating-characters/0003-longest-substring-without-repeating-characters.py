@@ -2,12 +2,12 @@ class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
         max_length = 0
         for i in range(len(s)):
-            set_1 = set()
+            unique = set()
             for j in range(i,len(s)):
-                if s[j] in set_1:
+                if s[j] in unique:
                     break
-                set_1.add(s[j])
-            max_length = max(max_length, len(set_1))
+                unique.add(s[j])
+            max_length = max(max_length, len(unique))
         return max_length
 
 
